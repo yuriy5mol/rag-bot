@@ -1,0 +1,10 @@
+langchain
+langchain-text-splitters
+langchain-openai
+langchain-pinecone
+langgraph
+pinecone
+beautifulsoup4
+requests
+python-dotenv
+aiogram

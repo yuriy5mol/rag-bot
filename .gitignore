@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables (CRITICAL: Do not commit your keys!)
+.env
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Mac OS
+.DS_Store
+
+# Documentation & Tutorials
+*_quickstart.md
+AGENTS.md
+.agents/
